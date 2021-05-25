@@ -55,7 +55,7 @@ Let's see the overview :
 
 ![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_s2_overview.jpg)
 
-seems that it's about welding , assemble the signal line into the container.
+seems that it's about ultrasonic welding , assemble the signal line into the container.
 
 ![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_s2_assemble.jpg)
 
@@ -63,6 +63,41 @@ Seems that the signal line contains 3 parts : line, small DC motor, a terminal
 
 there's no server motors used in this station , cylinders are mainly used.
 
+The raw materials are all putted on the tray first , then the automatic statin assemble them together.
+There is no material feed device here.
+
+5 Another station in this line, I suppose it's the 1st
+It's consist of 2 turntables, in fact there are 2 stations here. They are parallel stations.
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_s3_overview.jpg)
 
 
 
+6 Another station in this line,  the key device of this station is the ultrasonic welding
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_s4_overview.jpg)
+
+
+
+There are 2 vibrating discs here , I suppose there are screws in the discs. So this station is used to assembling and ultrasonic welding.
+but I can't figer out what's the process.
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_s4_p1.jpg)
+
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_s4_p2.jpg)
+
+
+It's not a totally automatic station, here need a worker to operate.
+
+
+7 The last 2 stations are parallel stations. 
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_s5_overview.jpg)
+
+Here used 3 servo motors. It's XYZ coordinates system.
+It need a worker to operate too.
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_s5_ext_1.jpg)
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_s5_ext_2.jpg)
