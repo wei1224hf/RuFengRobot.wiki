@@ -49,3 +49,20 @@ This is an inner part of the product, I don't know what's this.
 
 This is another inner part of the product, I don't know what's this.
 
+
+4.  Another station in this line, I suppose it's the second to last
+Let's see the overview :
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_s2_overview.jpg)
+
+seems that it's about welding , assemble the signal line into the container.
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_s2_assemble.jpg)
+
+Seems that the signal line contains 3 parts : line, small DC motor, a terminal
+
+there's no server motors used in this station , cylinders are mainly used.
+
+
+
+
