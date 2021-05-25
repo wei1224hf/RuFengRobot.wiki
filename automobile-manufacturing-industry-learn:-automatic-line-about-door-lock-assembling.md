@@ -25,3 +25,21 @@ The key part of this station:
 Look at the two emergency stop buttons , it means that this is a manual station, not an auto station.
 This is the last step of this automatic line.
 
+
+3.   Let's analysis the parts of the product
+There are 5 parts totaly in the product.
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_p_p1.jpg)
+This is the container of the product.
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_p_p2.jpg)
+This is the key hole part of the product.
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_p_p3.jpg)
+This is the signal line of the product.
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_p_p4.jpg)
+This is an inner part of the product, I don't know what's this.
+
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/w1_p_p5.jpg)
+This is another inner part of the product, I don't know what's this.
+
