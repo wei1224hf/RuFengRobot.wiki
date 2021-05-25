@@ -5,3 +5,12 @@ let's see the overview preview:
 
 there are 7 stations in the line.
 it's hard to see the detail steps from the drawing.
+Now let's analysis the line station by station.
+
+2 Lock quality check 
+here is the overview of this station:
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/mobile_lock_qc_3.jpg)
+The key part of this station:
+![preview](https://raw.githubusercontent.com/wei1224hf/RuFengRobot/main/pic/mobile_lock_qc_2.jpg)
+To make sure everty product could be used easily.
+Look at the two emergency stop buttons , it means that this is a manual station, not a auto station.
